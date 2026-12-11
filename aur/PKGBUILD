@@ -1,5 +1,5 @@
 # Maintainer: Praneeth Ashok Kumar <praneethashok14@gmail.com>
-pkgname=plasma6-applets-nexus-widgets
+pkgname=nexus-widgets
 _repo=nexus-widgets
 pkgver=1.0.0
 pkgrel=1

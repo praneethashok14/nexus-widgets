@@ -1,4 +1,4 @@
-pkgbase = plasma6-applets-nexus-widgets
+pkgbase = nexus-widgets
 	pkgdesc = KDE Plasma 6 desktop and panel widgets for NEXUS: Nexus Search, Ask AI, System Monitor and Clipboard
 	pkgver = 1.0.0
 	pkgrel = 1
@@ -22,4 +22,4 @@ pkgbase = plasma6-applets-nexus-widgets
 	source = nexus-widgets::git+https://github.com/praneethashok14/nexus-widgets.git#tag=v1.0.0
 	sha256sums = SKIP
 
-pkgname = plasma6-applets-nexus-widgets
+pkgname = nexus-widgets

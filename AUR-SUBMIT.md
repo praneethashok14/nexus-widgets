@@ -70,19 +70,19 @@ makepkg --printsrcinfo > .SRCINFO     # regenerate whenever PKGBUILD changes
 
 ## 3. Publish to the AUR
 
-The name `plasma6-applets-nexus-widgets` was free on 2026-12-11. Use the same AUR account
+The name `nexus-widgets` was free on 2026-12-11. Use the same AUR account
 and SSH key as for `nexus-hub`.
 
 ```sh
-git clone ssh://aur@aur.archlinux.org/plasma6-applets-nexus-widgets.git aur-repo
+git clone ssh://aur@aur.archlinux.org/nexus-widgets.git aur-repo
 cp aur/PKGBUILD aur/.SRCINFO aur-repo/
 cd aur-repo
 git add PKGBUILD .SRCINFO
-git commit -m "Initial upload: plasma6-applets-nexus-widgets 1.0.0"
+git commit -m "Initial upload: nexus-widgets 1.0.0"
 git push
 ```
 
-Check <https://aur.archlinux.org/packages/plasma6-applets-nexus-widgets>.
+Check <https://aur.archlinux.org/packages/nexus-widgets>.
 
 ## Updating later
 

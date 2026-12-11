@@ -26,7 +26,7 @@ vertical one) and opens the full view when clicked:
 From the AUR:
 
 ```sh
-yay -S plasma6-applets-nexus-widgets      # or paru -S …
+yay -S nexus-widgets      # or paru -S …
 ```
 
 Then right-click the desktop or a panel → **Add Widgets…** → search for "NEXUS" and drag
