@@ -1,0 +1,20 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Praneeth",
+                "Email": "praneethashok14@gmail.com"
+            }
+        ],
+        "Category": "Utilities",
+        "Description": "Open Nexus Search to find apps, files and settings, run commands or ask AI",
+        "Icon": "nexus",
+        "Id": "io.github.praneethashok14.nexus.search",
+        "License": "MIT",
+        "Name": "Nexus Search",
+        "Version": "1.0.0",
+        "Website": "https://github.com/praneethashok14/nexus-widgets"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

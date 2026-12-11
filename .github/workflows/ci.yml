@@ -1,0 +1,33 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+
+jobs:
+  arch-package:
+    runs-on: ubuntu-latest
+    container: archlinux:latest
+    steps:
+      - name: Install tools and Plasma libraries
+        run: |
+          pacman -Syu --noconfirm --needed base-devel git namcap jq kpackage qt6-declarative \
+            plasma-workspace libplasma plasma5support kirigami libksysguard ksystemstats sqlite qt6-tools
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Check the widgets
+        run: sh tests/check.sh
+      - name: Build the package from this checkout
+        run: |
+          useradd -m builder
+          cp -r . /home/builder/src && chown -R builder /home/builder/src
+          cd /home/builder/src/aur
+          # build from the checked-out code instead of the git tag
+          sed -i 's|^source=.*|source=("nexus-widgets::git+file:///home/builder/src")|' PKGBUILD
+          # -d: nexus-hub lives in the AUR, so pacman can't install it here
+          su builder -c "git config --global --add safe.directory '*' && cd /home/builder/src/aur && makepkg -d --noconfirm"
+          tar -tf *.pkg.tar.zst | grep -c 'usr/share/plasma/plasmoids/.*/metadata.json' | grep -qx 4
+          namcap PKGBUILD *.pkg.tar.zst || true
