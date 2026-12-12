@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.1.0 (2026-12-12)
+
+- **Ask AI**: pick the AI provider and model right in the widget. The lists come from
+  NEXUS (`nexus --models`, only the providers you turned on), you can type any other
+  model name, and the widget remembers your choice. "Default" keeps using NEXUS's
+  default provider and model. Needs NEXUS 1.0.0 or newer.
+
 ## 1.0.0 (2026-12-11)
 
 First release, for KDE Plasma 6 and NEXUS 0.1.1 or newer.

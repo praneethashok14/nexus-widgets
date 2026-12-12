@@ -7,7 +7,7 @@ They are a companion to NEXUS: each one hands its work to the NEXUS you already 
 | Widget | On the desktop | In a panel | What it talks to |
 |---|---|---|---|
 | **Nexus Search** | a search bar | the NEXUS icon | opens Nexus Search (`nexus --search`), the same window as Meta+Space |
-| **Ask AI** | a question box | an icon with a pop-up | sends your question to a new NEXUS AI Chat (`nexus --ask "…"`) with your default model |
+| **Ask AI** | a question box with provider and model pickers | an icon with a pop-up | sends your question to a new NEXUS AI Chat (`nexus --ask "…" --provider … --model …`); "Default" uses NEXUS's default provider and model |
 | **System Monitor** | CPU, memory, swap, disk, temperature, network | small CPU and RAM meters | Plasma's system sensors; *Open in NEXUS* opens the NEXUS System Monitor |
 | **Clipboard** | your clipboard history | an icon with a pop-up | reads the history NEXUS keeps; click an entry to copy it again; *Open in NEXUS* to pin or delete |
 
