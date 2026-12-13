@@ -9,11 +9,11 @@
         ],
         "Category": "Utilities",
         "Description": "Your NEXUS clipboard history: click an entry to copy it again",
-        "Icon": "edit-paste",
+        "Icon": "nexus",
         "Id": "io.github.praneethashok14.nexus.clipboard",
         "License": "MIT",
         "Name": "Clipboard (NEXUS)",
-        "Version": "1.1.0",
+        "Version": "1.1.1",
         "Website": "https://github.com/praneethashok14/nexus-widgets"
     },
     "X-Plasma-API-Minimum-Version": "6.0"

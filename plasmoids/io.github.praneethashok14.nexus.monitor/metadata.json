@@ -9,11 +9,11 @@
         ],
         "Category": "Utilities",
         "Description": "CPU, memory, disk, temperature and network at a glance; opens the NEXUS monitor",
-        "Icon": "utilities-system-monitor",
+        "Icon": "nexus",
         "Id": "io.github.praneethashok14.nexus.monitor",
         "License": "MIT",
         "Name": "System Monitor (NEXUS)",
-        "Version": "1.1.0",
+        "Version": "1.1.1",
         "Website": "https://github.com/praneethashok14/nexus-widgets"
     },
     "X-Plasma-API-Minimum-Version": "6.0"

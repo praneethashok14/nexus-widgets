@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1 (2026-12-13)
+
+- All four widgets use the NEXUS logo as their icon (in Add Widgets and the panel).
+
 ## 1.1.0 (2026-12-12)
 
 - **Ask AI**: pick the AI provider and model right in the widget. The lists come from

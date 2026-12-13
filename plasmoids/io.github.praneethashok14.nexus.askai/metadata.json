@@ -9,11 +9,11 @@
         ],
         "Category": "Utilities",
         "Description": "Type a question, pick a provider and model, and get the answer in NEXUS AI Chat",
-        "Icon": "dialog-messages",
+        "Icon": "nexus",
         "Id": "io.github.praneethashok14.nexus.askai",
         "License": "MIT",
         "Name": "Ask AI (NEXUS)",
-        "Version": "1.1.0",
+        "Version": "1.1.1",
         "Website": "https://github.com/praneethashok14/nexus-widgets"
     },
     "X-Plasma-API-Minimum-Version": "6.0"
